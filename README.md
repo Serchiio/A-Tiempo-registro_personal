@@ -91,6 +91,7 @@ Claro, oscuro, **alto contraste** (para leer sin esfuerzo) o **personalizado** c
 - **Ausencias** (vacaciones, incapacidades, permisos por horas y otras) con avisos en la campanita.
 - **Domingos y festivos:** lista de citados, faltantes e impresión en PDF con varios estilos; recuerda el orden de la lista y se puede indicar si la empresa los trabaja o no.
 - **Reporte de Excel** por rango de fechas, con una hoja por empleado (semana por semana, con las notas y decisiones de cada día y de dónde sale cada cifra), logo y colores de la empresa.
+- **Horas extra al detalle:** cuántas tiene disponibles cada persona, de qué días salieron, cuáles se usaron para compensar (con su motivo) y cuáles ya se pagaron, en pantalla y en el Excel de resumen (una hojita por persona). El sistema cuenta minutos completos.
 - **Estadísticas** de puntualidad, horas extra y ausencias, con la lista completa de cada ranking y de cada nivel de puntualidad.
 - **Avisos del soporte** en la campanita (actualizaciones importantes o mantenimiento), con su color según la urgencia.
 - **Gestión de empleados** y turnos.
