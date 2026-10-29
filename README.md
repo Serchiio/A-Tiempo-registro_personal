@@ -11,7 +11,7 @@ Ve a la sección [**Releases**](../../releases/latest) y baja el instalador que 
 | `Instalador_ATiempo_x64.exe` | Windows de 64 bits (lo normal en equipos de los últimos años) |
 | `Instalador_ATiempo_x86.exe` | Windows de 32 bits y Windows 7 |
 
-Cada release trae un archivo `SHA256SUMS.txt` para comprobar que la descarga no se corrompió.
+Cada release trae un archivo `SHA256SUMS.txt` para comprobar que la descarga no se corrompió. Los archivos `programa_ATiempo_*.bin` son los que usa A Tiempo para actualizarse solo; no hace falta descargarlos.
 
 > Si Windows muestra el aviso de SmartScreen, pulsa **Más información › Ejecutar de todas formas**.
 
@@ -89,7 +89,7 @@ Claro, oscuro, **alto contraste** (para leer sin esfuerzo) o **personalizado** c
 - **Turnos fijos, rotativos y de apoyo**, con detección del cambio de turno según la hora de llegada.
 - **Editar registro** para corregir o completar las marcas de un empleado.
 - **Ausencias** (vacaciones, incapacidades, permisos por horas y otras) con avisos en la campanita.
-- **Domingos y festivos:** lista de citados, faltantes e impresión en PDF con varios estilos; recuerda el orden de la lista y se puede indicar si la empresa los trabaja o no.
+- **Domingos y festivos:** lista de citados, faltantes e impresión en PDF con varios estilos; recuerda el orden de la lista y se puede indicar si la empresa los trabaja o no. Un mismo día puede tener varias listas (por ejemplo un domingo partido en turnos), con una tira de fechas, dos vistas y Ctrl+Z.
 - **Reporte de Excel** por rango de fechas, con una hoja por empleado (semana por semana, con las notas y decisiones de cada día y de dónde sale cada cifra), logo y colores de la empresa.
 - **Horas extra al detalle:** cuántas tiene disponibles cada persona, de qué días salieron, cuáles se usaron para compensar (con su motivo) y cuáles ya se pagaron, en pantalla y en el Excel de resumen (una hojita por persona). El sistema cuenta minutos completos.
 - **Estadísticas** de puntualidad, horas extra y ausencias, con la lista completa de cada ranking y de cada nivel de puntualidad.
@@ -103,7 +103,7 @@ Claro, oscuro, **alto contraste** (para leer sin esfuerzo) o **personalizado** c
 
 1. Ejecuta el instalador y sigue los pasos.
 2. Abre A Tiempo y configura el horario y los empleados desde **Configuración**.
-3. Cuando hay una versión nueva, A Tiempo avisa y se actualiza en el mismo lugar **sin tocar tus datos** (antes crea un respaldo automático).
+3. Cuando hay una versión nueva, A Tiempo avisa; al aceptar, se actualiza en el mismo lugar **sin tocar tus datos** (antes crea un respaldo automático), sin asistente y sin permisos de administrador si su carpeta lo permite, y se abre solo. Si la versión nueva no logra abrir 3 veces seguidas, vuelve sola a la anterior.
 
 ## Requisitos
 
@@ -112,7 +112,7 @@ Claro, oscuro, **alto contraste** (para leer sin esfuerzo) o **personalizado** c
 
 ## Privacidad
 
-Las marcaciones, los datos de los empleados y las fotos se guardan **únicamente en el equipo donde está instalado el programa**. El programa no envía datos de asistencia a ningún servidor. Lo único que sale del equipo es lo que el usuario decide enviar a soporte (por ejemplo, un ticket, sus capturas o el paquete de diagnóstico), la consulta de actualizaciones y la consulta de avisos del soporte.
+Las marcaciones, los datos de los empleados y las fotos se guardan **únicamente en el equipo donde está instalado el programa**. El programa no envía datos de asistencia a ningún servidor. Lo único que sale del equipo es lo que el usuario decide enviar a soporte (por ejemplo, un ticket, sus capturas o el paquete de diagnóstico), la consulta de actualizaciones y la consulta de avisos del soporte. Si una actualización falla y el programa vuelve a la versión anterior, deja un ticket para el soporte con datos técnicos del programa (sin información de empleados).
 
 ## Soporte
 
